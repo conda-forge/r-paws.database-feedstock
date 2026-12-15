@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.database
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8ceec7a2b58a01603c01e062006e9c8ff25507827bc576b0e770470d9ac793f4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
